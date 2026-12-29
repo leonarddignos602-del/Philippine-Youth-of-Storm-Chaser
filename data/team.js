@@ -45,6 +45,10 @@
           name: "Leonard Dignos",
           area: "Calabarzon",
           image: "leonard.webp"
+        }, {
+          name: "Zeid C. Constantino",
+          area: "Cagayan Valley",
+          src: "zeid.webp"
         }
       ],
     },
@@ -59,6 +63,10 @@
           name: "Gavin Zeus Pepito",
           area: "Central Visayas",
           image: "gavin.webp"
+        },
+        {
+          name: "Jan Ray J. Maniel",
+          area: "Central Visayas"
         },
         {
           name: "Jim Emmanuel Formentera",
@@ -79,6 +87,11 @@
         {
           name: "Aaron Gonzales",
           area: "Zamboanga Peninsula"
+        },
+        {
+          name: "Daniel Justine R. Tarranza",
+          area: "Libungan, Cotabato",
+          image: "daniel.webp"
         },
         {
           name: "Elton Jade",
