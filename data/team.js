@@ -66,7 +66,7 @@
         },
         {
           name: "Jan Ray Maniel",
-          area: "Central Visayas"
+          area: "Western Visayas"
         },
         {
           name: "Jim Emmanuel Formentera",
@@ -90,7 +90,7 @@
         },
         {
           name: "Daniel Justine Tarranza",
-          area: "Libungan, Cotabato",
+          area: "SOCCSKSARGEN",
         },
         {
           name: "Elton Jade",
@@ -152,7 +152,8 @@
         },
        {
         name: "Xavier Jace S. Divinagracia",
-        area: "Zamboanga Peninsula"
+        area: "Zamboanga Peninsula",
+        image: "xavier.webp"
        },
         {
           name: "Zaq Villanueva",
