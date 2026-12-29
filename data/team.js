@@ -151,6 +151,11 @@
           area: "Caraga",
           image: "vince.webp"
         },
+       {
+        name: "Xavier Jace S. Divinagracia",
+        area: "Zamboanga Peninsula",
+        image: "xavier.webp"
+       },
         {
           name: "Zaq Villanueva",
           area: "Caraga",
