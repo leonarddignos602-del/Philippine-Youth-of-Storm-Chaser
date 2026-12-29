@@ -46,7 +46,7 @@
           area: "Calabarzon",
           image: "leonard.webp"
         }, {
-          name: "Zeid C. Constantino",
+          name: "Zeid Constantino",
           area: "Cagayan Valley",
           src: "zeid.webp"
         }
@@ -65,7 +65,7 @@
           image: "gavin.webp"
         },
         {
-          name: "Jan Ray J. Maniel",
+          name: "Jan Ray Maniel",
           area: "Central Visayas"
         },
         {
@@ -89,7 +89,7 @@
           area: "Zamboanga Peninsula"
         },
         {
-          name: "Daniel Justine R. Tarranza",
+          name: "Daniel Justine Tarranza",
           area: "Libungan, Cotabato",
           image: "daniel.webp"
         },
