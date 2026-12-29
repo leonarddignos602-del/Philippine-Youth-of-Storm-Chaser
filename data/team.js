@@ -151,7 +151,7 @@
           image: "vince.webp"
         },
        {
-        name: "Xavier Jace S. Divinagracia",
+        name: "Xavier Jace Divinagracia",
         area: "Zamboanga Peninsula",
         image: "xavier.webp"
        },
