@@ -91,7 +91,6 @@
         {
           name: "Daniel Justine Tarranza",
           area: "Libungan, Cotabato",
-          image: "daniel.webp"
         },
         {
           name: "Elton Jade",
@@ -153,8 +152,7 @@
         },
        {
         name: "Xavier Jace S. Divinagracia",
-        area: "Zamboanga Peninsula",
-        image: "xavier.webp"
+        area: "Zamboanga Peninsula"
        },
         {
           name: "Zaq Villanueva",
