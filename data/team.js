@@ -48,7 +48,7 @@
         }, {
           name: "Zeid Constantino",
           area: "Cagayan Valley",
-          src: "zeid.webp"
+          image: "zeid.webp"
         }
       ],
     },
