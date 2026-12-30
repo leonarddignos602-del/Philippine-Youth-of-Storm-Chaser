@@ -91,6 +91,7 @@
         {
           name: "Daniel Justine Tarranza",
           area: "SOCCSKSARGEN",
+          image: "daniel.webp"
         },
         {
           name: "Elton Jade",
